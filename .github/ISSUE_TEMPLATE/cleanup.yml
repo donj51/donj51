@@ -1,0 +1,13 @@
+﻿name: Cleanup / Refactor task
+about: Create a small, actionable cleanup or refactor task
+title: \"cleanup: <short description>\"
+labels: cleanup
+assignees: []
+body:
+- \"## What\"
+- \"Describe the code that needs cleanup\"
+- \"## Why\"
+- \"Why this change is helpful\"
+- \"## Acceptance criteria\"
+- \"- Small, testable changes\"
+- \"- No breaking changes to functionality\"

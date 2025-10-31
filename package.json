@@ -1,0 +1,16 @@
+﻿{
+  "name": "donj51-website",
+  "version": "0.1.0",
+  "private": true,
+  "devDependencies": {
+    "prettier": "^2.8.0",
+    "eslint": "^8.30.0",
+    "stylelint": "^14.0.0",
+    "http-server": "^14.1.1"
+  },
+  "scripts": {
+    "format": "prettier --write \"site/**/*.{js,css,html,json,md}\"",
+    "lint": "eslint \"site/**/*.js\" || true",
+    "serve": "http-server site -p 8080"
+  }
+}
